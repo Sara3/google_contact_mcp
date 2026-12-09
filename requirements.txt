@@ -1,6 +1,7 @@
-fastapi
-uvicorn
-mcp[cli]
-google-auth
-google-api-python-client
-google-auth-oauthlib
+starlette>=0.40
+uvicorn>=0.30
+anyio>=4.0
+mcp[cli]>=1.12,<2
+google-auth>=2.30
+google-api-python-client>=2.130
+google-auth-oauthlib>=1.2
